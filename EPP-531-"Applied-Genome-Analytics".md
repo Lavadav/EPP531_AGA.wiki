@@ -1,4 +1,4 @@
-Syllabus
+[EPP 531 Syllabus](https://drive.google.com/file/d/1IfzHiGYTwnDr-Q0GN9ud67DTT1slZqr6/view?usp=sharing)
 
 Course Description
 
