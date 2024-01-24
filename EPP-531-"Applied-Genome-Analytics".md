@@ -1,6 +1,6 @@
-[EPP 531 Syllabus](https://drive.google.com/file/d/1IfzHiGYTwnDr-Q0GN9ud67DTT1slZqr6/view?usp=sharing)
+### [EPP 531 Syllabus](https://drive.google.com/file/d/1IfzHiGYTwnDr-Q0GN9ud67DTT1slZqr6/view?usp=sharing)
 
-Course Description
+# Course Description
 
 | Course Schedule | Outline |  Slides, Lab, Other resources |
 | --- | --- | --- |
