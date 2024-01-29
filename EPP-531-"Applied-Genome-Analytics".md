@@ -6,5 +6,5 @@
 | --- | --- | --- |
 | 1/24/2024 | Introduction |  |
 | Module 1 |
-| 1/29/2024 | Introduction to Plant Genomics |  |
+| 1/29/2024 | Introduction to Plant Genomics | [Slides](https://drive.google.com/file/d/1cV549YhV3gEJzCD9sdEbRA98TY-stXTD/view?usp=sharing) |
 | 1/31/2024 | Introduction to Biological Computing | |
