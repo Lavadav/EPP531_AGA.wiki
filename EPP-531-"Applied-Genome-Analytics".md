@@ -8,8 +8,3 @@
 | Module 1 |
 | 1/29/2024 | Introduction to Plant Genomics | [Slides_1](https://drive.google.com/file/d/1cV549YhV3gEJzCD9sdEbRA98TY-stXTD/view?usp=sharing) |
 | 1/31/2024 | Introduction to Biological Computing | [Slides_2](https://drive.google.com/file/d/1dSM5sFBIphUG4VT9wAIYDvgx8H9Zuxyc/view?usp=sharing) |
-
-```
-hytmfjgggjk
-
-```
