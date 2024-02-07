@@ -50,4 +50,4 @@ This lab is designed to practice basic Unix commands and prepare students for sh
 
 ### 24. Count the number of genes again in both the files.
 
-### 25. Extract lie 250 from the file "mgGenes.txt".
+### 25. Extract line 250 from the file "mgGenes.txt".
