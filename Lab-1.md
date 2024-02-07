@@ -22,7 +22,7 @@ This lab is designed to practice basic Unix commands and prepare students for sh
 
 ### 10. Import the file "Myfile_1.txt" from local to Sphinx.
 
-### 11. Download the data onto your computer.
+### 11. Download the data onto your computer. [Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
 
 ### 12. Import the folder to the current working directory.
 
