@@ -25,3 +25,5 @@ curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
 ### 7. Run blast to compare Arabidopsis peptide sequence to Zebrafish database.
 
 ### 8. Discuss the results.
+
+### Run the same commands using program "Diamond".
