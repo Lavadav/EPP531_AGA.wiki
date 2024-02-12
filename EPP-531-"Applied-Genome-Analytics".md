@@ -10,5 +10,5 @@
 | 1/31/2024 | Introduction to Biological Computing | [M1_Slides_2](https://drive.google.com/file/d/1dSM5sFBIphUG4VT9wAIYDvgx8H9Zuxyc/view?usp=sharing) |
 | 2/05/2024 | Writing a Scientific Manuscript & Introduction to Command Line| [M1_Slides_3](https://drive.google.com/file/d/1VhYlo6MD3TujFWMS_XYhfHBOH0Zcuh4v/view?usp=sharing)|
 | 2/07/2024 | Introduction to Command Line 1 | [M1_Lab 1](https://github.com/Lavadav/EPP531_AGA/wiki/Lab-1) |
-| 2/12/2024 | Introduction of Command Line 2 | [M1_lab 2](https://github.com/Lavadav/EPP531_AGA/wiki/Lab-2) |
+| 2/12/2024 | Introduction of Command Line 2 | [M1_Lab 2](https://github.com/Lavadav/EPP531_AGA/wiki/Lab-2) |
 | Module 2 |
