@@ -26,4 +26,4 @@ curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
 
 ### 8. Discuss the results.
 
-### Run the same commands using program "Diamond".
+### 9. Run the same commands using program "Diamond".
