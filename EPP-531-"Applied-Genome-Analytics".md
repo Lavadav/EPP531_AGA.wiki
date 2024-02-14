@@ -12,3 +12,4 @@
 | 2/07/2024 | Introduction to Command Line 1 | [M1_Lab 1](https://github.com/Lavadav/EPP531_AGA/wiki/Lab-1) |
 | 2/12/2024 | Introduction of Command Line 2 | [M1_Lab 2](https://github.com/Lavadav/EPP531_AGA/wiki/Lab-2) |
 | Module 2 |
+| 2/14/2024 | DNA and RNA | [M2_slides](https://drive.google.com/file/d/1xNBLdILqdMQXaHPkqhCLJg5rbAPZC13y/view?usp=sharing) |
