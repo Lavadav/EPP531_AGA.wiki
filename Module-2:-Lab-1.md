@@ -27,4 +27,10 @@ or
 samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtools_HiFI_reads.fq
 ```
 
-### Stem 3: Genome Assembly with Hifi Data (No Hi-C)
+### Stem 3: QC of Hi-C Data 
+```
+spack load fastqc
+fastqc *fastq.gz -o Hi-C_fastqc
+```
+
+### Step 4: Genome Assembly with Hifi Data (No Hi-C)
