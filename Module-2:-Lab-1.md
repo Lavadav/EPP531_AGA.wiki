@@ -28,8 +28,12 @@ samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtoo
 ```
 
 ### Stem 3: QC of Hi-C Data 
+Load FastQC
 ```
 spack load fastqc
+```
+Run FastQC on Hi-C Files
+```
 fastqc *fastq.gz -o Hi-C_fastqc
 ```
 
