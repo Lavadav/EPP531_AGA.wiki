@@ -44,7 +44,7 @@ samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtoo
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/sassafras_samtools_HiFI_reads.fq .
 ```
 
-### Stem 3: QC of Hi-C Data 
+### Step 3: QC of Hi-C Data 
 Load FastQC
 ```
 spack load fastqc
