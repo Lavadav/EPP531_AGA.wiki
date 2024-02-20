@@ -47,6 +47,7 @@ sassafras_samtools_HiFI_reads.fq
 ```
 
 ### Step 5: Genome Assembly with Hifi + Hi-C Data
+```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
 -t 4
@@ -54,3 +55,4 @@ sassafras_samtools_HiFI_reads.fq
 --h1 salbidum01_1334141_S3HiC_R1.fastq.gz
 --h2 salbidum01_1334141_S3HiC_R2.fastq.gz
 sassafras_samtools_HiFI_reads.fq
+```
