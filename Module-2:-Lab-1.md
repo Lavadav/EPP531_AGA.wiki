@@ -22,5 +22,9 @@ Test Longqc
 ```
 apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --version
 ```
+Run LongQC
+```
+apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 10 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
+```
 
 ### Stem 3: Genome Assembly with Hifi Data (No Hi-C)
