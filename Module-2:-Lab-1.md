@@ -38,3 +38,5 @@ fastqc *fastq.gz -o Hi-C_fastqc
 ```
 
 ### Step 4: Genome Assembly with Hifi Data (No Hi-C)
+
+### Step 5: Genome Assembly with Hifi + Hi-C Data
