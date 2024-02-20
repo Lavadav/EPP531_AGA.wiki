@@ -92,5 +92,5 @@ conda config --add channels bioconda
 conda config --add channels conda-forge
 conda config --set channel_priority strict
 ```
-You are all set. Enjoy!
+You are all set.
 
