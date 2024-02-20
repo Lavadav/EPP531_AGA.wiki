@@ -6,5 +6,17 @@ bedtools bamtofastq -i m84109_240206_204137_s2.hifi_reads.bc2017.bam -fq sassafr
 ```
 
 ### Step 2: QC of Hifi Data
+Put the following in your bash script:
+```
+export PATH=$PATH:/pickett_shared/software/apptainer_unprivileged/bin/
+```
+Apply the change:
+```
+source ~/.bashrc
+```
+Test Longqc
+```
+apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --version
+```
 
 ### Stem 3: Genome Assembly with Hifi Data (No Hi-C)
