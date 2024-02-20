@@ -30,6 +30,7 @@ Run LongQC
 ```
 apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 3 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
 ```
+[LongQc Result](https://drive.google.com/file/d/1GUfLJkI5nLSvJ004sMWIky8SmBroGcx3/view?usp=sharing)
 
 ### Step 2: Convert BAM to Fastq
 ```
@@ -53,6 +54,8 @@ Run FastQC on Hi-C Files
 ```
 fastqc *fastq.gz -o Hi-C_fastqc
 ```
+[FastQC R1 Result](https://drive.google.com/file/d/1iFZfAbw-lL48PO4ybKM3WpSzZvDGo380/view?usp=sharing)
+[FastQC R2 Result](https://drive.google.com/file/d/14lz7mx5I_cdIxI9FZw1BmsPOKhP0_6vV/view?usp=sharing)
 
 ### Step 4: Genome Assembly with Hifi Data (No Hi-C)
 ```
