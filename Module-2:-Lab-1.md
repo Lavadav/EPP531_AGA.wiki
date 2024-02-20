@@ -3,9 +3,9 @@
 ### Step 1: Convert BAM to Fastq
 ```
 bedtools bamtofastq -i m84109_240206_204137_s2.hifi_reads.bc2017.bam -fq sassafras_bedtools_HiFI_reads.fq
-
+```
 or
-
+```
 samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtools_HiFI_reads.fq
 ```
 
