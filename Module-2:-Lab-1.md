@@ -75,7 +75,7 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.12.0-Linux-x86_64.sh
 
 Then, run the script - 
 ```bash
-bash Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-py39_4.12.0-Linux-x86_64.sh
 ```
 Conda will be installed. You will have to log out and then log back in. Then, in order to correctly use Bioconda, run these commands (you have to run these just once) -
 ```bash
