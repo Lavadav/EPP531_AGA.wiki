@@ -28,7 +28,7 @@ apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --versi
 ```
 Run LongQC
 ```
-apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 3 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
+apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
 ```
 ### [LongQc Result](https://drive.google.com/file/d/1GUfLJkI5nLSvJ004sMWIky8SmBroGcx3/view?usp=sharing)
 
