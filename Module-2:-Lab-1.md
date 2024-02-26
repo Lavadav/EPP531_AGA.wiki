@@ -59,7 +59,14 @@ fastqc *fastq.gz -o Hi-C_fastqc
 ### [FastQC R2 Result](https://drive.google.com/file/d/14lz7mx5I_cdIxI9FZw1BmsPOKhP0_6vV/view?usp=sharing)
 
 
-### Step 4: Genome Assembly with Hifi Data (No Hi-C)
+### Step 4: Downsample HiFi Reads
+```
+spack load seqtk
+seqtk sample -s100 <input.fq> <no. of sequences> > <new_name.fq>
+```
+
+
+### Step 5: Genome Assembly with Hifi Data (No Hi-C)
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_no_Hi-C \
@@ -68,7 +75,7 @@ fastqc *fastq.gz -o Hi-C_fastqc
 sassafras_samtools_HiFI_reads.fq
 ```
 
-### Step 5: Genome Assembly with Hifi + Hi-C Data
+### Step 6: Genome Assembly with Hifi + Hi-C Data
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
