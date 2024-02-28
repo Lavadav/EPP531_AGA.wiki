@@ -53,7 +53,7 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
--t 3 \
+-t 2 \
 -s (0.40 - 0.55) \
 --hg-size (16000 - 1800m) \
 --h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
