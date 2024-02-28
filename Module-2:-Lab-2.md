@@ -1,5 +1,5 @@
 # Hifiasm Assembly 
-### Troubleshooting with (-s) and (-u) parameters
+### 1. Troubleshooting with (-s) and (-u) parameters
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
