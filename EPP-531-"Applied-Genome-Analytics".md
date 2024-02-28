@@ -16,4 +16,4 @@
 | 2/19/2024 | Data Types in Genomics | [M2_Slides_2](https://drive.google.com/file/d/1KbO1S0Sj-rV54UDt77oeoF6_jzFolSeD/view?usp=sharing) |
 | 2/21/2024 | Genome Assembly Lab 1 | [M2_Lab_1](https://github.com/Lavadav/EPP531_AGA/wiki/Module-2:-Lab-1) |
 | 2/26/2024 | Sequencing and Coverage | [M2_Slides_3](https://drive.google.com/file/d/1-wxKeoX2ESPz8U0ppL79iD_2yZfbzmKJ/view?usp=sharing) |
-| 2/28/2024 | HiFiasm Assembly and Stats | 
+| 2/28/2024 | HiFiasm Assembly and Stats | [M2_Lab_2](https://github.com/Lavadav/EPP531_AGA/wiki/Module-2:-Lab-2) |
