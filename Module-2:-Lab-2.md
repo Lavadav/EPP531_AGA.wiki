@@ -1,5 +1,7 @@
 # Hifiasm Assembly 
 
+## Sassafras Chromosome Number: 2n=48
+
 ## 1. Convert Hifiasm output to FASTA file
 ```
 # convert gfa to fasta - primary haplotype
