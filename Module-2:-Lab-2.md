@@ -49,7 +49,7 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/Sassafras_DS_60x.fastq .
 ```
 
-## 4. Troubleshooting with (-s) and (--hg-size) parameters
+## 4. Troubleshooting with (-s) and (--hg-size) [parameters](https://github.com/Lavadav/EPP531_AGA/wiki/Troubleshooting-Assignment)
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
