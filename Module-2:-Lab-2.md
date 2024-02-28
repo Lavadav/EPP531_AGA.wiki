@@ -60,3 +60,7 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 --h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
 sassafras_samtools_HiFI_reads.fq
 ```
+
+## 5. Assignment for next week
+* Next Step is removal of Chloroplast and Mitochondria sequences. Sassafras has chloroplast genome but no motochondria genome.
+* Find the Mitochondrial genome for the closest relative of _Sassafras albidum_
