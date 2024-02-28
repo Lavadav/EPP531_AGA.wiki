@@ -48,7 +48,7 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/sassafras_samtools_HiFI_reads.fq .
 ```
 
-## 3. Troubleshooting with (-s) and (-u) parameters
+## 3. Troubleshooting with (-s) and (--hg-size) parameters
 ```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
