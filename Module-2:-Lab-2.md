@@ -63,7 +63,8 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 --hg-size (1600 - 1700m) \
 --h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
 --h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
-sassafras_samtools_HiFI_reads.fq
+sassafras_samtools_HiFI_reads.fq \
+>& hifiasm_output.txt
 ```
 
 ## 5. Assignment for next week
