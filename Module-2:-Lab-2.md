@@ -62,5 +62,5 @@ sassafras_samtools_HiFI_reads.fq
 ```
 
 ## 5. Assignment for next week
-* Next Step is removal of Chloroplast and Mitochondria sequences. Sassafras has chloroplast genome but no motochondria genome.
-* Find the Mitochondrial genome for the closest relative of _Sassafras albidum_
+Next Step is removal of Chloroplast and Mitochondria sequences. Sassafras has chloroplast genome but no mitochondria genome.
+### Find the Mitochondrial genome for the closest relative of _Sassafras albidum_?
