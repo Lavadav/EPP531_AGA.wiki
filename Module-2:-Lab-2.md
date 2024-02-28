@@ -23,9 +23,9 @@ in=Sassafras_V1.0_with_Hi-C_30X.hic.hap1.p_ctg.fasta \
 in=Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.fasta \
 > Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.stats.txt
 ```
-### Notes on Bbmap stats
-1. N/L50
-2. N/L90
+### * Notes on Bbmap stats
+1. N/L50: The length of the shortest contig for which longer and equal length contigs cover at least 50 % of the assembly (L50 gives number of contigs).
+2. N/L90: The length of the shortest contig for which longer and equal length contigs cover at least 90 % of the assembly (L90 gives number of contigs).
 
 ## 3. Troubleshooting with (-s) and (-u) parameters
 ```
