@@ -29,6 +29,7 @@ in=Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.fasta \
 1. N/L50: The length of the shortest contig for which longer and equal length contigs cover at least 50 % of the assembly (L50 gives number of contigs).
 2. N/L90: The length of the shortest contig for which longer and equal length contigs cover at least 90 % of the assembly (L90 gives number of contigs).
 
+### * [Hifiasm Initial Stats](https://docs.google.com/spreadsheets/d/1eug3d-GsCbq81uj2KoCKubx7hlf4R3ck/edit?usp=sharing&ouid=107066011727784164153&rtpof=true&sd=true)
 ## 
 ## 3. Hifi and Hi-C Data
 ### Hi-C Data
