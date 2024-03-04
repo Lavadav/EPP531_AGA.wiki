@@ -1,5 +1,5 @@
 # 1. 103x
-### Alaa, Caleb, Jesse, Jackson
+## Alaa, Caleb, Jesse, Jackson
 ```
 1700m, 0.45
 1700m, 0.5
@@ -7,7 +7,7 @@
 ```
 
 # 2. 90x
-### Harleen, Alina, Aaron, Django
+## Harleen, Alina, Aaron, Django
 ```
 1700m, 0.4
 1700m, 0.45
@@ -15,7 +15,7 @@
 ```
 
 # 3. 80x
-### Peter, Cengizhan, Andrew, Edanur
+## Peter, Cengizhan, Andrew, Edanur
 ```
 1700m, 0.4
 1700m, 0.45
@@ -23,7 +23,7 @@
 ```
 
 # 4. 103x
-### Zane, shade
+## Zane, shade
 ```
 1700m, 0.4, -u
 1700m, 0.45, -u
