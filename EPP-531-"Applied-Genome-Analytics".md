@@ -23,4 +23,4 @@
 | 3/13/2024 | Spring Break |
 | 3/18/2024 | Mid-Term |
 | 3/20/2024 | Mid-Term |
-| 3/25/2024 | 
+| 3/25/2024 | Genome Assesment | [M2_Lab_3](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Assesment) |
