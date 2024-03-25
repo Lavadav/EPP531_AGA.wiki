@@ -18,3 +18,9 @@
 | 2/26/2024 | Sequencing and Coverage | [M2_Slides_3](https://drive.google.com/file/d/1-wxKeoX2ESPz8U0ppL79iD_2yZfbzmKJ/view?usp=sharing) |
 | 2/28/2024 | HiFiasm Assembly and Stats | [M2_Lab_2](https://github.com/Lavadav/EPP531_AGA/wiki/Module-2:-Lab-2) |
 | 3/04/2024 | K-mer | [M2_Slides_4](https://drive.google.com/file/d/1jr4nGDGaoPtZo4TgEisZS8cTLeaoJtjX/view?usp=sharing) |
+| 3/06/2024 | HiFiasm Assembly and Stats (Continued) | [M2_Lab_2](https://github.com/Lavadav/EPP531_AGA/wiki/Module-2:-Lab-2) |
+| 3/11/2024 | Spring Break |
+| 3/13/2024 | Spring Break |
+| 3/18/2024 | Mid-Term |
+| 3/20/2024 | Mid-Term |
+| 3/25/2024 | 
