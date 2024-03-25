@@ -7,6 +7,7 @@ cd Busco
 ```
 
 ### Symbolically link the fasta file to the current directory
+```
 mv <path to file.fasta> .
 ```
 
