@@ -45,6 +45,6 @@ python remove_contigs_by_name.py Alignment_list.txt assembly.fasta
 mv assembly.fasta assembly-CP_filtered.fasta
 ```
 
-## Now use the filtered fasta file to remove mitochondria sequence and rerun the BUSCO.
+## 8. Now use the filtered fasta file to remove mitochondria sequence and rerun the BUSCO.
 
 
