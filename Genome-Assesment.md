@@ -7,8 +7,7 @@ cd Busco
 ```
 
 ### Symbolically link the fasta file to the current directory
-```
-ln -s <path to file.fasta> .
+mv <path to file.fasta> .
 ```
 
 ### Check if BUSCO is loaded by singualirity
