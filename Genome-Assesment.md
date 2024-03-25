@@ -39,7 +39,7 @@ cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Busco/remove_contigs_by_nam
 ```
 ### Find the list of mapping scaffolds
 ```
-python3 find_scaffolds_by_paf_coverage.py Alignment.paf Alignment_list.txt
+python3 find_scaffolds_by_paf_coverage.py Alignment.paf > Alignment_list.txt
 ```
 ### Remove the mapping contigs
 ```
