@@ -29,9 +29,9 @@ ln -s /path_to/salbidum01_1334141_S3HiC_R1.fastq.gz .
 ln -s /path_to/salbidum01_1334141_S3HiC_R2.fastq.gz .
 cd ..
 
-bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
+bash /pickett_shared/software/juicer-1.6/CPU/juicer.sh \
         -g sassafrass_hap1.p_ctg \
-        -D /pickett_shared/software/juicer-1.6/AWS/ \
+        -D /pickett_shared/software/juicer-1.6/ \
         -t 10 \
         -d /path_to/Juicer/hap1/ \
         -z ./references/sassafrass_hap1.p_ctg.fasta \
