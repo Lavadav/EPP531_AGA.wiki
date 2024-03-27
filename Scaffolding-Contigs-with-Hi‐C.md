@@ -1,0 +1,38 @@
+## 9. Juicer
+```
+mkdir Juicer
+cd Juicer/
+
+#Hap 1
+mkdir hap1
+cd hap1/
+
+mkdir references
+cd references/
+ln -s </pwd/sassafrass_hap1.p_ctg.fasta> .
+
+spack load /be6uuqp
+bwa index sassafrass_hap1.p_ctg.fasta
+cd ..
+
+mkdir restriction_sites
+cd restriction_sites/
+python /pickett_flora/software/juicer/misc/generate_site_positions.py DpnII sassafrass_hap1.p_ctg ../references/sassafrass_hap1.p_ctg.fasta
+awk 'BEGIN{OFS="\t"}{print $1, $NF}' sassafrass_hap1.p_ctg_DpnII.txt > sassafrass_hap1.p_ctg_DpnII.chrom.sizes
+cd ..
+
+mkdir fastq
+cd fastq/
+ln -s /pwd/salbidum01_1334141_S3HiC_R1.fastq.gz .
+ln -s /pwd/salbidum01_1334141_S3HiC_R2.fastq.gz .
+cd ..
+
+bash /pickett_flora/software/juicer/scripts/juicer.sh \
+        -g redbud_juicer_h1_v1.0 \
+        -D /pickett_flora/software/juicer/ \
+        -t 10 \
+        -d /pwd/Juicer/hap1/ \
+        -z ./references/sassafrass_hap1.p_ctg.fasta \
+        -p ./restriction_sites/sassafrass_hap1.p_ctg_DpnII.chrom.sizes \
+        -y ./restriction_sites/sassafrass_hap1.p_ctg_DpnII.txt
+```
