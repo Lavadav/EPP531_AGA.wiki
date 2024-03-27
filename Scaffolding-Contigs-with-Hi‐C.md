@@ -28,7 +28,7 @@ ln -s /pwd/salbidum01_1334141_S3HiC_R2.fastq.gz .
 cd ..
 
 bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
-        -g redbud_juicer_h1_v1.0 \
+        -g sassafrass_hap1.p_ctg \
         -D /pickett_shared/software/juicer-1.6/AWS/ \
         -t 10 \
         -d /pwd/Juicer/hap1/ \
