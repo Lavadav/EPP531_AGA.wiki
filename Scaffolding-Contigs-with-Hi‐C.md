@@ -1,3 +1,5 @@
+[Scaffolding Slides](https://drive.google.com/file/d/1yq3LY4t-t3XjNn4SLnzbjB9KxLEKq38U/view?usp=sharing)
+
 ## 9. Juicer
 ```
 mkdir Juicer
