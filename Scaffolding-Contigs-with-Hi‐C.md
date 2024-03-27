@@ -31,7 +31,7 @@ cd ..
 
 bash /pickett_shared/software/juicer-1.6/CPU/juicer.sh \
         -g sassafrass_hap1.p_ctg \
-        -D /pickett_shared/software/juicer-1.6/ \
+        -D /pickett_shared/software/juicer-1.6/CPU/ \
         -t 10 \
         -d /path_to/Juicer/hap1/ \
         -z ./references/sassafrass_hap1.p_ctg.fasta \
