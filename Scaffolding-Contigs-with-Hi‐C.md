@@ -33,7 +33,7 @@ bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
         -g sassafrass_hap1.p_ctg \
         -D /pickett_shared/software/juicer-1.6/AWS/ \
         -t 10 \
-        -d /pwd/Juicer/hap1/ \
+        -d /path_to/Juicer/hap1/ \
         -z ./references/sassafrass_hap1.p_ctg.fasta \
         -p ./restriction_sites/sassafrass_hap1.p_ctg_DpnII.chrom.sizes \
         -y ./restriction_sites/sassafrass_hap1.p_ctg_DpnII.txt
