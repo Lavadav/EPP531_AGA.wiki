@@ -25,8 +25,8 @@ cd ..
 
 mkdir fastq
 cd fastq/
-ln -s /pwd/salbidum01_1334141_S3HiC_R1.fastq.gz .
-ln -s /pwd/salbidum01_1334141_S3HiC_R2.fastq.gz .
+ln -s /path_to/salbidum01_1334141_S3HiC_R1.fastq.gz .
+ln -s /path_to/salbidum01_1334141_S3HiC_R2.fastq.gz .
 cd ..
 
 bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
