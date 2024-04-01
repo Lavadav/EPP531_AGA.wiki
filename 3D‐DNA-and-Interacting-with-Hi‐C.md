@@ -22,5 +22,17 @@ or
 
 bash /pickett_shared/software/3d-dna-201008/run-asm-pipeline.sh --editor-repeat-coverage 8 --editor-coarse-resolution 50000 --editor-coarse-region 250000 Your_Assembly.fasta merged_nodups.txt
 ```
+Finalize 3D-DNA
+```
+bash /pickett_shared/software/3d-dna-201008/finalize/finalize-output-w-stats.sh \
+        -c 12 \ #no. of chromosomes
+        -s 15000 \ #tiny_thresholds
+        -l Your_Assembly \
+        Your_Assembly.final.cprops \
+        Your_Assembly.final.asm \
+        Your_Assembly.final.fasta \
+        final \
+        >& Your_Assembly.3d_dna_final.out
+```
 
 
