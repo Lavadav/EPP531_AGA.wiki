@@ -42,4 +42,11 @@ https://github.com/aidenlab/Juicebox
 ```
 [Juicebox Tutorial](https://www.youtube.com/watch?v=Nj7RhQZHM18)
 
+### Optional Step (on case by case basis)
+```
+bash /pickett_shared/software/3d-dna-201008/run-asm-pipeline-post-review.sh -r \
+Your_Assembly.final.review.assembly \
+Your_Assembly.fasta \
+merged_nodups.txt
+```
 
