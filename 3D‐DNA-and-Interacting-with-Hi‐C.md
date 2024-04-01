@@ -73,7 +73,7 @@ minimap2 -ax asm5 -t 5 hap1_subset_9.fa hap1_subset_9.fa > hap1-vs-hap2.sam
 convert SAM to BAM
 ```
 spack load /r67sol
-samtools view -b -@ 1 hap1-vs-hap2.sam > hap1-vs-hap2.bam
+samtools view -b -@ 1 hap1-vs-hap2.sam > Dogwood_hap1-vs-hap2_Chr9.bam
 
 ## Delete the SAM file to save space
 
@@ -81,6 +81,6 @@ rm hap1-vs-hap2.sam
 ```
 Running SyRi on BAM file
 ```
-
+singularity exec -B $PWD /sphinx_local/images/syri_1.6.3--py38hdbdd923_2.sif syri -c Dogwood_hap1-vs-hap2_Chr9.bam -r hap1_subset_9.fa -q hap2_subset_9.fa -F B --cigar --nc 3
 ```
 
