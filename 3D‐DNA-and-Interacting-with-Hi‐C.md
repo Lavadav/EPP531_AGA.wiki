@@ -92,4 +92,15 @@ nano genomes.txt
 hap1_subset_9.fa        Hap1_Chr09
 hap2_subset_9.fa        Hap2_Chr09
 ```
+Plot Figure with plotsr
+```
+#Install plotsr with conda
+conda create -n plotsr
+conda activate plotsr
+conda install bioconda::plotsr
 
+#Run Plotsr
+plotsr --sr syri.out --genomes genomes.txt -o ChBrave_chr9-vs-K2_chr9.png -H 8 -W 10 -d 300
+
+conda deactivate
+```
