@@ -25,3 +25,4 @@
 | 3/20/2024 | Mid-Term |
 | 3/25/2024 | Genome Assesment | [M2_Lab_3](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Assesment) |
 | 3/27/2024 | Scaffolding | [M2_Lab_4](https://github.com/Lavadav/EPP531_AGA/wiki/Scaffolding-Contigs-with-Hi%E2%80%90C) |
+| 4/01/2024 | Interacting with Hi-C | 
