@@ -83,4 +83,13 @@ Running SyRi on BAM file
 ```
 singularity exec -B $PWD /sphinx_local/images/syri_1.6.3--py38hdbdd923_2.sif syri -c Dogwood_hap1-vs-hap2_Chr9.bam -r hap1_subset_9.fa -q hap2_subset_9.fa -F B --cigar --nc 3
 ```
+make a text file to name Fasta files
+```
+nano genomes.txt
+```
+"Genome.txt" file format
+```
+hap1_subset_9.fa        Hap1_Chr09
+hap2_subset_9.fa        Hap2_Chr09
+```
 
