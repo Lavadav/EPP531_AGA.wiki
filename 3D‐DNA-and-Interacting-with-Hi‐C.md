@@ -79,5 +79,8 @@ samtools view -b -@ 1 hap1-vs-hap2.sam > hap1-vs-hap2.bam
 
 rm hap1-vs-hap2.sam
 ```
+Running SyRi on BAM file
+```
 
+```
 
