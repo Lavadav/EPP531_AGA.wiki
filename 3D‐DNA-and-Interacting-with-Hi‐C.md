@@ -55,7 +55,7 @@ merged_nodups.txt
 Run BUSCO on your new Genome Assembly
 ```
 
-## SyRi: Visualizing the genome
+## 12. SyRi: Visualizing the genome
 Make new directory
 ```
 mkdir Syri
