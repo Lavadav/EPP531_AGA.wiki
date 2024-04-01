@@ -50,3 +50,8 @@ Your_Assembly.fasta \
 merged_nodups.txt
 ```
 
+## 11. Accessing Completeness
+```
+Run BUSCO on your new Genome Assembly
+```
+
