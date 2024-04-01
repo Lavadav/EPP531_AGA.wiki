@@ -55,3 +55,29 @@ merged_nodups.txt
 Run BUSCO on your new Genome Assembly
 ```
 
+## SyRi: Visualizing the genome
+Make new directory
+```
+mkdir Syri
+cd Syri
+```
+Link the fasta files in the current directory
+```
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/*.fa .
+```
+Align the two fasta sequences
+```
+spack load minimap2
+minimap2 -ax asm5 -t 5 hap1_subset_9.fa hap1_subset_9.fa > hap1-vs-hap2.sam
+```
+convert SAM to BAM
+```
+spack load /r67sol
+samtools view -b -@ 1 hap1-vs-hap2.sam > hap1-vs-hap2.bam
+
+## Delete the SAM file to save space
+
+rm hap1-vs-hap2.sam
+```
+
+
