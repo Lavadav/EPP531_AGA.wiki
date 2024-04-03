@@ -27,4 +27,4 @@
 | 3/27/2024 | Scaffolding | [M2_Lab_4](https://github.com/Lavadav/EPP531_AGA/wiki/Scaffolding-Contigs-with-Hi%E2%80%90C) |
 | 4/01/2024 | Interacting with Hi-C & SyRi | [M2_Lab_5](https://github.com/Lavadav/EPP531_AGA/wiki/3D%E2%80%90DNA-and-Interacting-with-Hi%E2%80%90C) |
 | Module 3 |
-|4/03/2024 | Genome Annotation | M3_Slides_1 |
+|4/03/2024 | Genome Annotation | [M3_Slides_1](https://drive.google.com/file/d/1iM4iX33mASDoT3bz_bDs9sOgDuSnyfeE/view?usp=sharing) |
