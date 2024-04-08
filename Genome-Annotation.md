@@ -2,6 +2,9 @@
 ### Dependencies Needed
 1. Prerequisites: Perl 5.8.0 or higher, Python 3.
 2. Databases: [Dfam](https://dfam.org/home), [Repbase](https://www.girinst.org/repbase/)
+3. Softwares: [Tandem Repeat Finder (TRF)](https://github.com/Benson-Genomics-Lab/TRF), [RECON](http://eddylab.org/software/recon/), [RMBlast](https://www.repeatmasker.org/rmblast/), [GenomeTools](https://genometools.org/), [LTR_retriever](https://github.com/oushujun/LTR_retriever), [MAFFT](https://mafft.cbrc.jp/alignment/software/), [CD-HIT](https://sites.google.com/view/cd-hit), [NINJA](https://github.com/TravisWheelerLab/NINJA)
+4. Search Engine: We will use BLAST.
+5. Core Softwares: [RepeatMasker](https://www.repeatmasker.org/RepeatMasker/), [RepeatModeler](https://www.repeatmasker.org/RepeatModeler/)
 
 ### 1. Building Database
 ```
