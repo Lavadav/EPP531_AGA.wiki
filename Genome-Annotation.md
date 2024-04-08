@@ -8,6 +8,9 @@
 
 ### 1. Building Database
 ```
+# Load the right Perl
+spack load /ajwoixl
+
 /pickett_shared/software/RepeatModeler-2.0.3/BuildDatabase -name Redbud -engine ncbi Redbud_Genome_Hap2.fasta
 ```
 ### 2. RepeatModeler
