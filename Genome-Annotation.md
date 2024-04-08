@@ -6,7 +6,7 @@
 4. Search Engine: We will use BLAST.
 5. Core Softwares: [RepeatMasker](https://www.repeatmasker.org/RepeatMasker/), [RepeatModeler](https://www.repeatmasker.org/RepeatModeler/)
 
-### Redbud Genome
+### Input Data: Redbud Genome
 ```
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Genome_Hap2.fasta .
 ```
