@@ -8,7 +8,7 @@
 
 ### Redbud Genome
 ```
-ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.fasta .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Genome_Hap2.fasta .
 ```
 
 ### 1. Building Database
