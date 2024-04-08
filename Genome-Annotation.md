@@ -1,5 +1,7 @@
 ## RepeatModeler and RepeatMasker
-Dependencies Needed
+### Dependencies Needed
+Prerequisites: Perl 5.8.0 or higher, Python 3.
+Databases: [Dfam](https://dfam.org/home), [Repbase](https://www.girinst.org/repbase/)
 
 ### 1. Building Database
 ```
