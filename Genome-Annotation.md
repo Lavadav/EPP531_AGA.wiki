@@ -6,6 +6,11 @@
 4. Search Engine: We will use BLAST.
 5. Core Softwares: [RepeatMasker](https://www.repeatmasker.org/RepeatMasker/), [RepeatModeler](https://www.repeatmasker.org/RepeatModeler/)
 
+### Redbud Genome
+```
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.fasta .
+```
+
 ### 1. Building Database
 ```
 # Load the right Perl
