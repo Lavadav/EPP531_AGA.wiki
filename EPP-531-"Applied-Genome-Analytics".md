@@ -29,3 +29,4 @@
 | Module 3 |
 | 4/03/2024 | Genome Annotation | [M3_Slides_1](https://drive.google.com/file/d/1iM4iX33mASDoT3bz_bDs9sOgDuSnyfeE/view?usp=sharing) |
 | 4/08/2024 | RepeatModler | [M3_Lab_1](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Annotation) |
+| 4/10/2024 | RepeatModler & RepeatMasker | 
