@@ -28,6 +28,8 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 ```
 ### 4. RepeatMasker
 ```
+#Mask our genome
+
 /pickett_shared/software/RepeatMasker/RepeatMasker \
 -lib Redbud_totalRepeatLib.fa \
 -e rmblast \
