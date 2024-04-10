@@ -33,7 +33,7 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 /pickett_shared/software/RepeatMasker/RepeatMasker \
 -lib Redbud_totalRepeatLib.fa \
 -e rmblast \
--pa 6 \
+-pa 3 \
 -nolow \
 -xsmall \
 -gff \
