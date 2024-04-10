@@ -37,6 +37,6 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 -nolow \
 -xsmall \
 -gff \
-Redbud_chr_all.fasta \
+Redbud_Genome_Hap2.fasta \
 >& Redbud_1.0.0_RMasker.out
 ```
