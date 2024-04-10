@@ -26,3 +26,15 @@ spack load /ajwoixl
 ```
 cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /pickett_shared/software/RepeatMasker/Libraries/RMRB.fasta Path_to/Redbud-families.fa > Redbud_totalRepeatLib.fa
 ```
+### 4. RepeatMasker
+```
+/pickett_shared/software/RepeatMasker/RepeatMasker \
+-lib Redbud_totalRepeatLib.fa \
+-e rmblast \
+-pa 6 \
+-nolow \
+-xsmall \
+-gff \
+Redbud_chr_all.fasta \
+>& Redbud_1.0.0_RMasker.out
+```
