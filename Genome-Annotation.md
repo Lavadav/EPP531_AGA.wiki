@@ -40,3 +40,19 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 Redbud_Genome_Hap2.fasta \
 >& Redbud_1.0.0_RMasker.out
 ```
+### Download RNAseq Data from NCBI
+Make a SRR-accession list .txt file
+```
+SRR10584713
+SRR21411472
+SRR21411471
+```
+Now lets download the data from NCBI
+```
+spack load sratoolkit
+
+for i in $(cat srr_accessions.txt);
+do
+    prefetch $i && fasterq-dump $i
+done
+```
