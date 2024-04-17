@@ -70,7 +70,7 @@ STAR \
         --genomeFastaFiles Redbud_Ragtag_Salsa_Hap2.masked.fasta \
         --runThreadN 3
 ```
-### STAR Mapping RNAseq Data
+### 7. STAR Mapping RNAseq Data
 ```
 STAR \
         --genomeDir Hap1 \
