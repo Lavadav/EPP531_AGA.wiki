@@ -70,3 +70,16 @@ STAR \
         --genomeFastaFiles Redbud_Ragtag_Salsa_Hap2.masked.fasta \
         --runThreadN 3
 ```
+### STAR Mapping RNAseq Data
+```
+STAR \
+        --genomeDir Hap1 \
+        --readFilesIn Redbud_rnaseq_1.fastq.gz Redbud_rnaseq_2.fastq.gz \
+        --readFilesCommand zcat \
+        --outFileNamePrefix Redbud_Hap1-rna_ \
+        --outSAMtype BAM SortedByCoordinate \
+        --outSAMstrandField intronMotif \
+        --limitBAMsortRAM 107374182400 \
+        --runThreadN 10 \
+>& star_hap1.out
+```
