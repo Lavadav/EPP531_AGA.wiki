@@ -40,7 +40,7 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 Redbud_Genome_Hap2.fasta \
 >& Redbud_1.0.0_RMasker.out
 ```
-### Download RNAseq Data from NCBI
+### 5. Download RNAseq Data from NCBI
 Make a SRR-accession list .txt file
 ```
 SRR10584713
@@ -55,4 +55,18 @@ for i in $(cat srr_accessions.txt);
 do
     prefetch $i && fasterq-dump $i
 done
+```
+### Merge all the fastq files in their respective pairs and compress them.
+
+### 6. STAR index the masked genome
+Copy/softlink your masked genome to current directory
+```
+spack load star
+
+STAR \
+        --runMode genomeGenerate \
+        --genomeDir Hap1 \
+        --genomeSAindexNbases 13 \
+        --genomeFastaFiles Redbud_Ragtag_Salsa_Hap2.masked.fasta \
+        --runThreadN 3
 ```
