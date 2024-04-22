@@ -32,3 +32,4 @@
 | 4/10/2024 | RepeatModler & RepeatMasker | [M3_Slides_2](https://drive.google.com/file/d/1fR9r320mun6Ddz5ZhrjGM8n2Oh7kah57/view?usp=sharing) |
 | 4/15/2024 | RNAseq | [M3_Slides_3](https://drive.google.com/file/d/1Pcd9Mze5mSF3umJgiljAqaUPP0moThgN/view?usp=sharing) |
 | 4/17/2024 | Mapping RNAseq Data | [M3_Lab_2](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Annotation) |
+| 4/22/2024 | BRAKER3 | M3_Slides_4 |
