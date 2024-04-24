@@ -131,3 +131,6 @@ singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --gen
 ```
 cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
 ```
+### Homework
+* Rub BUSCO on the protein fasta file.
+
