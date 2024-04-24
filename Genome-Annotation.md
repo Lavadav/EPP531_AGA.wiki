@@ -127,3 +127,7 @@ singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --gen
 --AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
 --species=Ccanadensis
 ```
+* Check the stats on gff3 file
+```
+cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
+```
