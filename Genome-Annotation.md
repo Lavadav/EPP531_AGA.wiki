@@ -102,3 +102,28 @@ export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
 export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
 echo $AUGUSTUS_CONFIG_PATH
 ```
+* Set path for AUGUSTUS config file in singularity interactive shell
+```
+singularity shell -B $PWD $BRAKER_SIF
+export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
+
+#Exit the interactive shell
+Ctrl + D
+```
+* Make a new directory
+```
+mkdir braker_hap1
+```
+* Script for running BBRAKER
+```
+singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --genome=Redbud_Ragtag_Salsa_Hap2.masked.fasta \
+--bam=Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam \
+--prot_seq=Viridiplantae.fa \
+--workingdir=braker_hap1 \
+--threads 20 \
+--useexisting \
+--gff3 \
+--AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
+--species=Ccanadensis
+```
