@@ -84,15 +84,21 @@ STAR \
 >& star_hap1.out
 ```
 ### 8. BRAKER
-Input files for BRAKER3
+* Input files for BRAKER3
 ```
 cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.masked.fasta .
 cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam .
 ```
-Download the orthoDB protein database for plants.
+* Download the orthoDB protein database for plants.
 ```
 wget https://bioinf.uni-greifswald.de/bioinf/partitioned_odb11/Viridiplantae.fa.gz
 
 #gunzip
 gunzip Viridiplantae.fa.gz
+```
+* Set the path for BRAKER and AUGUSTUS config files
+```
+export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
+export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
 ```
