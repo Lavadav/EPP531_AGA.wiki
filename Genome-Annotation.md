@@ -121,7 +121,7 @@ singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --gen
 --bam=Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam \
 --prot_seq=Viridiplantae.fa \
 --workingdir=braker_hap1 \
---threads 20 \
+--threads 5 \
 --useexisting \
 --gff3 \
 --AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
