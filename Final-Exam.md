@@ -3,3 +3,13 @@
 ## 2. 5 points for some cool analysis or figure we did not discuss in the class.
 ## 3. 5 points for Reviewing this class.
 ## [Reference Article](https://academic.oup.com/g3journal/article/12/1/jkab380/6460957?searchresult=1)
+
+# Data
+## 10 cores assigned to each group (**please do not exceed**).
+```
+/pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Final_Data/
+```
+1. Franklinia: Zane and Shade
+2. Redbud: Peter, Cengizhan, Andrew and Edanur
+3. Rose: Harleen, Alina, Aaron and Django
+4. Sassafras: Alaa, Caleb, Jesse and Jackson
