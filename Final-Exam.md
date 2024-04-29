@@ -9,7 +9,7 @@
 ```
 Data Location: /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Final_Data/
 ```
-1. Franklinia (2n=36, Genome Size: 790 mb): Zane and Shade
-2. Redbud (2n=14, Genome Size: 364 mb): Peter, Cengizhan, Andrew and Edanur
-3. Rose: Harleen, Alina, Aaron and Django
-4. Sassafras: Alaa, Caleb, Jesse and Jackson
+1. Assembly: Franklinia (2n=36, Genome Size: 790 mb): Zane and Shade
+2. Assembly: Redbud (2n=14, Genome Size: 364 mb): Peter, Cengizhan, Andrew and Edanur
+3. Annotation: Rose: Harleen, Alina, Aaron and Django
+4. Annotation: Sassafras: Alaa, Caleb, Jesse and Jackson
