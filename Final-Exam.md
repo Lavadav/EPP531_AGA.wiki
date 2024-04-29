@@ -7,7 +7,7 @@
 # Data
 ## 10 cores assigned to each group (**please do not exceed**).
 ```
-/pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Final_Data/
+Data Location: /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Final_Data/
 ```
 1. Franklinia: Zane and Shade
 2. Redbud: Peter, Cengizhan, Andrew and Edanur
