@@ -34,3 +34,4 @@
 | 4/17/2024 | Mapping RNAseq Data | [M3_Lab_2](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Annotation) |
 | 4/22/2024 | BRAKER | [M3_Slides_4](https://drive.google.com/file/d/1HWFxpePeIJXv9inqIx9l-atavzuFZl8g/view?usp=sharing) |
 | 4/24/2024 | BRAKER3 | [M3_Lab_3](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Annotation) |
+| 4/29/2024 | EnTAP | [M3_Lab_4](https://github.com/Lavadav/EPP531_AGA/wiki/Genome-Annotation)
