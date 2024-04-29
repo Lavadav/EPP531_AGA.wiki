@@ -138,3 +138,11 @@ cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
 The Eukaryotic Non-Model Transcriptome Annotation Pipeline ([EnTAP](https://onlinelibrary.wiley.com/doi/full/10.1111/1755-0998.13106)) is designed to improve the accuracy, speed, and flexibility of functional gene annotation for de novo assembled transcriptomes in non-model eukaryotes.
 [EnTAP Documentation](https://entap.readthedocs.io/en/v0.8.1-beta/introduction.html)
 
+* Rename the BRAKER protein file
+```
+mv braker.aa Ccanadensis_protein_hap1.fasta
+```
+* Softlink the protein file to EnTAP directory
+```
+ln -s path_to/Ccanadensis_protein_hap1.fasta .
+```
