@@ -36,3 +36,5 @@ awk '/^S/{print ">"$2;print $3}' Hifiasm_output.bp.p_ctg.gfa > Hifiasm_output.bp
 ml BBMap/39.19-GCC-13.3.0
 stats.sh Hifiasm_output.bp.p_ctg.fasta > Hifiasm_output.bp.p_ctg.stats.txt
 ```
+
+# Homework: Repeat the above steps with Hi-C files being used in for Hifiasm assembly.
