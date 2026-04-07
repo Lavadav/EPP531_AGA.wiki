@@ -22,7 +22,7 @@ ml picard/3.3.0-Java-17
 java -jar $EBROOTPICARD/picard.jar \
                 AddOrReplaceReadGroups \
                 I=mapped_SRR7774156_sorted.bam \
-                O=Final_SRR7774156_read_groups.bam \
+                O=Final_SRR7774156_sorted_read_groups.bam \
                 RGSM=SRR7774156 \
                 RGLB=SRR7774156 \
                 RGPL=illumina \
