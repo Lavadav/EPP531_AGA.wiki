@@ -7,7 +7,7 @@ cp /work/pbgg8900/instructor_data/mapped_SRR7774156_sorted.bam
 ```
 samtools flagstat mapped_SRR7774156_sorted.bam > mapped_SRR7774156_sorted.stats
 ```
-Step 8: Adding Read Groups
+## Step 8: Adding Read Groups
 Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.
 
 Some programs require read groups to be present in the BAM files.
