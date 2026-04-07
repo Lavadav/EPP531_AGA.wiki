@@ -45,7 +45,7 @@ Input: Aligned .bam file from BWA Step
 Output: sorted and duplicate removed .bam file
 ```
 gatk MarkDuplicatesSpark \
--I Final_SRR7774156_sorted_read_groups.bam \
+        -I Final_SRR7774156_sorted_read_groups.bam \
         -M Final_SRR7774156_metrics_dup.txt \
         -O Final_SRR7774156_sorted_dup_reads.bam
 
